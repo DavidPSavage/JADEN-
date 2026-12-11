@@ -301,7 +301,7 @@ function renderYear(){yearEl.innerHTML='';yearEl.appendChild(mini(2026,12));for(
 var sel=null,my=2027,mm=1,notes={},dbh=null,tmr=null;
 function nid(y,m,d){return y+'-'+(m<10?'0':'')+m+'-'+(d<10?'0':'')+d}
 var nt=document.getElementById('nt'),ns=document.getElementById('ns'),nbox=document.getElementById('note'),dp=document.getElementById('dp');
-var DEPTS=[['lou','Louboutin'],['release','Music'],['personal','Personal'],['hold','Hold'],['plain','Other']];
+var DEPTS=[['lou','Louboutin'],['release','Music'],['personal','Personal'],['hold','Hold'],['post','Post day'],['plain','Other']];
 var curDept='plain';
 DEPTS.forEach(function(x){var b=document.createElement('button');b.type='button';b.dataset.d=x[0];b.textContent=x[1];b.style.background=col(x[0]);b.setAttribute('aria-pressed','false');
  b.onclick=function(){curDept=x[0];paintDept();save()};dp.appendChild(b)});
@@ -317,7 +317,7 @@ function dayItems(){var box=document.getElementById('di');box.innerHTML='';if(!s
   eb.onclick=function(){openEdit(it,r)};bt.appendChild(eb);bt.appendChild(db2);it.appendChild(bt);box.appendChild(it)})}
 function openEdit(it,r){it.innerHTML='';var inp=document.createElement('input');inp.type='text';inp.id='ei';inp.value=r.tt||r.t0||r.ab;it.appendChild(inp);
  var ch=r.p?'post':r.c,pk=document.createElement('div');pk.className='pk';
- DEPTS.concat([['post','Post day']]).forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x[1];b.style.background=col(x[0]);b.setAttribute('aria-pressed',x[0]===ch?'true':'false');
+ DEPTS.forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x[1];b.style.background=col(x[0]);b.setAttribute('aria-pressed',x[0]===ch?'true':'false');
   b.onclick=function(){ch=x[0];[].forEach.call(pk.children,function(q){q.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true')};pk.appendChild(b)});it.appendChild(pk);
  var bt=document.createElement('div');bt.className='bt';
  var sv=document.createElement('button');sv.type='button';sv.className='dl';sv.textContent='Save';
@@ -414,4 +414,4 @@ document.getElementById('clr').onclick=function(){sel=null;renderMonth()};
 window.addEventListener('hashchange',render);render();
 })();
 </script>
-<div style="text-align:center;font:600 11px Inter,sans-serif;opacity:.55;padding:24px 0 8px">Jaden World version 21</div>
+<div style="text-align:center;font:600 11px Inter,sans-serif;opacity:.55;padding:24px 0 8px">Jaden World version 22</div>
