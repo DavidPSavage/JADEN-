@@ -1,4 +1,4 @@
-<title>Sunset City rollout</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TLOSC"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#17151a">
+<title>Jaden World</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Jaden World"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#17151a">
 <script>var DBURL='https://jaden-47ea2-default-rtdb.firebaseio.com';
 if(!window.claude){var C={};['notes','deleted'].forEach(function(n){try{C[n]=JSON.parse(localStorage.getItem('tlosc_'+n)||'{}')}catch(e){C[n]={}}});
 var CB={notes:[],deleted:[]},started={};
@@ -17,15 +17,13 @@ window.claude={use:function(){return Promise.resolve({collection:colf})}}}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){})</script>
 
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="claude:search" content="Phone calendar of the Legend of Sunset City 2027 album rollout. Opens on a twelve-month year view that fits one phone screen; tap a month to open it with a colour-coded day grid and its list of dates. Tabs filter by Louboutin, release, shows, holds, confirmed and post days.">
+<meta name="claude:search" content="Jaden World: phone calendar of the Legend of Sunset City 2027 album rollout. Opens on a twelve-month year view that fits one phone screen; tap a month to open it with a colour-coded day grid and its list of dates. Tabs filter by Louboutin, release, shows, holds, confirmed and post days.">
 <style>
 :root{--bg:#f5f4f2;--fg:#17151a;--mute:#6b6670;--bar:#17151a;--barfg:#fff;--cell:#fff;--line:#dedbe2;--on:#ff6b00;--onfg:#fff;--btn:#2c2a31;
 --r-release:#b57bff;--r-lou:#ff5c7a;--r-lock:#4de8a8;--r-show:#ff3fb0;--r-hold:#f2d600;--r-confirmed:#34b8f5;--r-love:#17151a;--r-plain:#9a95a1;
 --c-release:#e3cfff;--c-lou:#ffb3c1;--c-lock:#a8f5d6;--c-show:#ff6cc4;--c-hold:#fff394;--c-confirmed:#7fd6ff;--c-plain:#fff;
 --grad:linear-gradient(90deg,#8b2fd9,#ec1cae 45%,#ff6b00)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0e12;--fg:#f1eff3;--mute:#a39fab;--cell:#1c1a21;--line:#2c2933;--r-love:#f1eff3;--c-plain:#e9e7ec;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f0e12;--fg:#f1eff3;--mute:#a39fab;--cell:#1c1a21;--line:#2c2933;--r-love:#f1eff3;--c-plain:#e9e7ec;color-scheme:dark}
-*{box-sizing:border-box}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}button{touch-action:manipulation}html{overscroll-behavior-y:none}.day,.mon,.nb,nav button{transition:none}
 body{background:var(--bg);color:var(--fg);font:15px/1.35 Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bar)}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bar);color:var(--barfg)}
@@ -41,7 +39,7 @@ nav button{flex:none;scroll-snap-align:start;border:0;border-radius:999px;paddin
 nav button .sw{width:11px;height:11px;border-radius:3px}
 nav button[aria-pressed=true]{background:var(--on);color:var(--onfg)}
 /* year */
-#year{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:8px;padding-block:10px;height:calc(100dvh - 112px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));min-height:560px}
+#year{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:8px;padding-block:10px;height:calc(100dvh - 124px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));min-height:560px}
 .mon{display:flex;flex-direction:column;background:var(--cell);border:1px solid var(--line);border-radius:12px;padding:7px 6px 6px;color:var(--fg);font:inherit;text-align:left;cursor:pointer;min-width:0}
 .mon h2{margin:0 0 3px 2px;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
 .mg{flex:1;display:grid;grid-template-columns:repeat(7,1fr);grid-auto-rows:1fr;gap:1.5px}
@@ -88,15 +86,63 @@ nav button[aria-pressed=true]{background:var(--on);color:var(--onfg)}
 .day.hn::after{content:"";position:absolute;top:5px;right:5px;width:7px;height:7px;border-radius:50%;background:var(--on)}
 .day{position:relative}
 .nq{margin:0 0 8px;padding:8px 10px;border-radius:8px;background:var(--cell);border:1px solid var(--line);font-size:13.5px;white-space:pre-wrap}
+
+/* paper look */
+:root{--bg:#fff;--fg:#000;--mute:#444;--cell:#fff;--line:#000;--on:#000;--onfg:#fff;--btn:#fff;--bar:#fff;--barfg:#000;color-scheme:light}
+body{background:#fff;color:#000;font:14px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif}
+body::before{background:#fff}
+header{background:#fff;color:#000;border-bottom:0}
+.rings{height:16px;margin-top:2px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='16' viewBox='0 0 18 16'%3E%3Crect x='5' y='1.5' width='8' height='13' rx='4' fill='none' stroke='%23000' stroke-width='2.4'/%3E%3Crect x='7.5' y='4' width='3' height='8' rx='1.5' fill='none' stroke='%23000' stroke-width='1'/%3E%3C/svg%3E") repeat-x left center/18px 16px}
+.top{background:none;padding-block:6px 4px;display:flex;align-items:center;gap:8px;min-height:0}
+.top h1{flex:1;text-align:center;text-transform:none;letter-spacing:-.03em;font:800 36px/1 "Helvetica Neue",Helvetica,Arial,sans-serif}
+.top small{display:block;white-space:nowrap;font:700 10px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.07em;margin-bottom:2px;opacity:1}
+.lgo{height:30px;width:auto;flex:none;max-width:84px;object-fit:contain}
+.bar{display:flex;gap:6px;align-items:center;padding-block:5px 7px}
+.nb{border:1px solid #000;border-radius:0;background:#fff;color:#000;font:700 13px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;padding:8px 11px;min-height:34px}
+.nb:focus-visible,nav button:focus-visible,.mon:focus-visible,.day:focus-visible{outline:2px solid #000;outline-offset:2px}
+nav{flex:1;min-width:0;padding-block:0;gap:6px}
+nav button{border:1px solid #000;border-radius:0;background:#fff;color:#000;font:700 12px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;padding:8px 10px;min-height:34px}
+nav button[aria-pressed=true]{background:#000;color:#fff}
+nav button .sw{border-radius:0;border:1px solid #000}
+.mon{border:1px solid #000;border-radius:0;padding:5px 4px 4px}
+.mon h2{text-transform:none;font:800 13px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.01em;margin:0 0 3px}
+.mg i{border-radius:0;color:#000;font-weight:600}.mg i.on{font-weight:800}
+.wk,.grid{gap:0}
+.grid{border-top:1px solid #000;border-left:1px solid #000}
+.wk span{font:700 10.5px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#000;text-transform:none;letter-spacing:0;padding:3px 0 5px}
+.day{border:0;border-right:1px solid #000;border-bottom:1px solid #000;border-radius:0;padding:2px;gap:2px;background:#fff}
+.day.blank{background:#fff;border-right:1px solid #000;border-bottom:1px solid #000}
+.day b{order:2;margin-top:auto;align-self:flex-end;font:700 15px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;padding:1px 2px 1px}
+.bars{order:1}
+.bars em{border-radius:1px;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.bars em.nn{border:1px solid #000}
+.day[aria-pressed=true]{outline:3px solid #000;outline-offset:-3px}
+#month{padding-block:6px 40px;max-width:none}
+#note{border:1px solid #000;border-radius:0;background:#fff}
+#nt{border:1px solid #000;border-radius:0;background:#fff;color:#000}
+#nt:focus-visible{outline:2px solid #000}
+#dp button{border-radius:0}#dp button[aria-pressed=true]{border-color:#000}
+#ex{border:1px solid #000;border-radius:0;background:#fff;color:#000;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.lh button{color:#000;text-decoration:underline}
+.row{border-radius:0}.del{border-radius:0}.nq{border-radius:0;border:1px solid #000;background:#fff}
+#toast{border-radius:0}#toast button{border-radius:0}
+#foot{display:flex;gap:14px;margin-top:16px;align-items:flex-start}
+#minis{display:flex;gap:12px;flex:none}
+.mc{border:0;background:none;padding:0;font:inherit;color:#000;text-align:left;cursor:pointer;width:104px}
+.mc b{display:block;font:800 9.5px/1.1 "Helvetica Neue",Helvetica,Arial,sans-serif;margin-bottom:3px}
+.mw,.md{display:grid;grid-template-columns:repeat(7,1fr);font-size:7.5px;line-height:1.55;text-align:center}.mw{font-weight:800}.md i,.mw i{font-style:normal}
+.inf{flex:1;min-width:0;text-align:center}.inf b{display:block;font:800 8.5px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.01em;margin-bottom:2px}
+.inf i{display:block;height:15px;border-bottom:1px solid #000}
 [hidden]{display:none!important}
 </style>
 <header>
-<div class="top g"><h1 id="ttl"><small>THREESIXZERO · ROLLOUT</small>The Legend of Sunset City</h1><button class="nb" id="b0" type="button" hidden>‹ Year</button><button class="nb" id="b1" type="button" hidden aria-label="Previous month">‹</button><button class="nb" id="b2" type="button" hidden aria-label="Next month">›</button></div>
-<nav id="tabs" class="g" aria-label="Filter the calendar"></nav>
+<div class="rings" aria-hidden="true"></div>
+<div class="top g"><img class="lgo" src="data:image/png;base64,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" alt=""><h1 id="ttl"><small>2027</small>Jaden World</h1><img class="lgo r" src="data:image/png;base64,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" alt=""></div>
+<div class="bar g"><button class="nb" id="b0" type="button" hidden>‹ Year</button><button class="nb" id="b1" type="button" hidden aria-label="Previous month">‹</button><button class="nb" id="b2" type="button" hidden aria-label="Next month">›</button><nav id="tabs" aria-label="Filter the calendar"></nav></div>
 </header>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ig" viewBox="0 0 24 24"><rect height="20" rx="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="5"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1.4" stroke="none"></circle></symbol><symbol id="tt" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path></symbol><symbol id="x" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"></path></symbol><symbol id="fb" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></symbol><symbol id="yt" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></symbol></svg>
 <section id="yv"><div class="g"><div id="year" role="list"></div></div></section>
-<section id="mv" class="g" hidden><div id="month"><div class="wk"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span></div><div class="grid" id="grid"></div><div id="note" hidden><label for="nt">Notes <span id="ns"></span></label><div id="dp" role="group" aria-label="Department"></div><textarea id="nt" placeholder="What is going on this day?"></textarea></div><div id="toast" role="status" hidden></div><button id="ex" type="button" aria-expanded="false">Expand ▾</button><div id="lw" hidden><div class="lh"><h3 id="lt"></h3><button id="clr" type="button" hidden>Show whole month</button></div><div id="list"></div></div></div></section>
+<section id="mv" class="g" hidden><div id="month"><div class="wk"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div><div class="grid" id="grid"></div><div id="note" hidden><label for="nt">Notes <span id="ns"></span></label><div id="dp" role="group" aria-label="Department"></div><textarea id="nt" placeholder="What is going on this day?"></textarea></div><div id="toast" role="status" hidden></div><button id="ex" type="button" aria-expanded="false">Expand ▾</button><div id="lw" hidden><div class="lh"><h3 id="lt"></h3><button id="clr" type="button" hidden>Show whole month</button></div><div id="list"></div></div><div id="foot"><div id="minis"></div><div class="inf"><b>THIS CALENDAR CONTAINS INFINITY</b><i></i><i></i><i></i><i></i><i></i></div></div></div></section>
 <div id="src" hidden>
 <article class="row confirmed" data-c="confirmed" data-p="0" data-ab="Joshua Tree Album Lockout" data-s="2026-12-06" data-e="2026-12-13"><div class="d"><b>DEC 6–13</b><i>Sun–Sun · 2026</i></div><div class="b"><h3>Joshua Tree Album Lockout</h3></div></article>
 <article class="row plain" data-c="plain" data-p="0" data-ab="Shoot Day at HOPE" data-s="2026-12-14" data-e="2026-12-14"><div class="d"><b>DEC 14</b><i>Mon · 2026</i></div><div class="b"><h3>Shoot Day at HOPE</h3></div></article>
@@ -261,14 +307,16 @@ function save(){var id=nt.dataset.id,v=nt.value;if(!dbh||!id)return;ns.textConte
 nt.addEventListener('input',save);
 (function(){if(!window.claude||!window.claude.use)return;
  window.claude.use('db').then(function(db){if(!db)return;dbh=db;
-  db.collection('deleted').onSnapshot(function(sn){var o={};sn.docs.forEach(function(d){o[d.id]=1});dead=o;render()},function(){});
-  db.collection('notes').onSnapshot(function(sn){var o={};sn.docs.forEach(function(d){var x=d.data();if(x&&x.text)o[d.id]={text:x.text,dept:x.dept||'plain'}});notes=o;
-   if(!mv.hidden){renderGrid();renderNotesList();noteUI()}},function(){})
+  db.collection('deleted').onSnapshot(function(sn){var o={};sn.docs.forEach(function(d){o[d.id]=1});var sg=Object.keys(o).sort().join(',');if(sg===dead._sg)return;Object.defineProperty(o,'_sg',{value:sg,enumerable:false,writable:true});dead=o;sched()},function(){});
+  db.collection('notes').onSnapshot(function(sn){var o={};sn.docs.forEach(function(d){var x=d.data();if(x&&x.text)o[d.id]={text:x.text,dept:x.dept||'plain'}});var sg=JSON.stringify(o);if(sg===notes._sg)return;Object.defineProperty(o,'_sg',{value:sg,enumerable:false,writable:true});notes=o;sched()},function(){})
  },function(){})})();
-var mv=document.getElementById('mv');
+var mv=document.getElementById('mv'),pend=false,rq=0;
+function sched(){if(document.activeElement===nt){pend=true;return}cancelAnimationFrame(rq);rq=requestAnimationFrame(function(){pend=false;var y=window.scrollY;render();window.scrollTo(0,y)})}
+nt.addEventListener('blur',function(){if(pend)setTimeout(sched,120)});
+function env0(){return 0}
 function renderGrid(){
  var g=document.getElementById('grid');g.innerHTML='';var f=new Date(my,mm-1,1).getDay(),n=new Date(my,mm,0).getDate();
- var top0=g.getBoundingClientRect().top+window.scrollY,rws=Math.ceil((f+n)/7),av=window.innerHeight-top0-84-(rws-1)*6;var dh=Math.max(86,Math.floor(av/rws));g.style.setProperty('--dh',dh+'px');g.style.setProperty('--fz',(dh>110?'8.5px':'7.5px'));
+ var hd=document.querySelector('header'),top0=(hd?hd.offsetHeight:120)+24+env0(),rws=Math.ceil((f+n)/7),av=window.innerHeight-top0-112;var dh=Math.max(78,Math.floor(av/rws));g.style.setProperty('--dh',dh+'px');g.style.setProperty('--fz',(dh>95?'8.5px':'8px'));
  for(var i=0;i<f;i++){var e=document.createElement('div');e.className='day blank';g.appendChild(e)}
  for(var d=1;d<=n;d++){(function(d){var rs=rows.filter(function(r){return ok(r)&&hasDay(r,my,mm,d)});
   var b=document.createElement('button');b.type='button';b.className='day';b.setAttribute('aria-pressed',sel===d?'true':'false');var nn=notes[nid(my,mm,d)];
@@ -294,37 +342,43 @@ function killRow(r){if(!dbh){toast('Deleting is not available in this view');ret
 function toast(msg,undo){var t=document.getElementById('toast');t.innerHTML='';var sp=document.createElement('span');sp.textContent=msg;t.appendChild(sp);
  if(undo){var u=document.createElement('button');u.type='button';u.textContent='Undo';u.onclick=function(){undo();t.hidden=true};t.appendChild(u)}
  t.hidden=false;clearTimeout(undoT);undoT=setTimeout(function(){t.hidden=true},7000)}
+function inR(y,m){var k=y*12+m;return k>=2026*12+12&&k<=2027*12+12}
+function miniCal(y,m){var f=new Date(y,m-1,1).getDay(),n=new Date(y,m,0).getDate(),h='<button type="button" class="mc" data-h="'+ym(y,m)+'" aria-label="'+MN[m-1]+' '+y+'"><b>'+MN[m-1]+' '+y+'</b><span class="mw"><i>S</i><i>M</i><i>T</i><i>W</i><i>T</i><i>F</i><i>S</i></span><span class="md">';
+ for(var i=0;i<f;i++)h+='<i></i>';for(var d=1;d<=n;d++)h+='<i>'+d+'</i>';return h+'</span></button>'}
+function renderFoot(){var el=document.getElementById('minis'),pm=mm===1?12:mm-1,py=mm===1?my-1:my,nm=mm===12?1:mm+1,ny=mm===12?my+1:my,h='';
+ if(inR(py,pm))h+=miniCal(py,pm);if(inR(ny,nm))h+=miniCal(ny,nm);el.innerHTML=h;
+ [].forEach.call(el.children,function(b){b.onclick=function(){window.scrollTo(0,0);location.hash=b.dataset.h}})}
 var expd=false,exKey='';
 function paintEx(){document.getElementById('lw').hidden=!expd;var b=document.getElementById('ex');b.textContent=expd?'Collapse ▴':'Expand ▾';b.setAttribute('aria-expanded',expd?'true':'false')}
 document.getElementById('ex').onclick=function(){expd=!expd;paintEx()};
 function renderMonth(){
  var k=my+'-'+mm;if(k!==exKey){exKey=k;expd=false}paintEx();
- renderGrid();noteUI();
+ renderGrid();noteUI();renderFoot();
  var list=document.getElementById('list');list.innerHTML='';
  var rs=rows.filter(function(r){return ok(r)&&(sel?hasDay(r,my,mm,sel):inMonth(r,my,mm))});
  rs.sort(function(a,b){var x=a.s||new Date(my,mm-1,a.th?1:28),y=b.s||new Date(my,mm-1,b.th?1:28);return x-y});
  renderNotesList._rs=rs;renderNotesList();
  document.getElementById('lt').textContent=sel?MN[mm-1]+' '+sel:MN[mm-1]+' '+my+' · '+rs.length+(rs.length===1?' item':' items');
  document.getElementById('clr').hidden=!sel}
-window.addEventListener('resize',function(){if(!document.getElementById('mv').hidden)renderGrid()});
+var lw=window.innerWidth;window.addEventListener('resize',function(){if(window.innerWidth===lw)return;lw=window.innerWidth;if(!document.getElementById('mv').hidden)renderGrid()});
 function render(){
  T.forEach(function(t){document.getElementById('t-'+t[0]).setAttribute('aria-pressed',t[0]===cur?'true':'false')});
  var h=(location.hash||'').slice(1),mt=/^(\d{4})-(\d{2})$/.exec(h);
  var b0=document.getElementById('b0'),b1=document.getElementById('b1'),b2=document.getElementById('b2'),yv=document.getElementById('yv'),mv=document.getElementById('mv'),ttl=document.getElementById('ttl');
  if(mt&&((+mt[1]===2027&&+mt[2]>=1&&+mt[2]<=12)||(+mt[1]===2026&&+mt[2]===12))){
   var ny=my!==+mt[1]||mm!==+mt[2];my=+mt[1];mm=+mt[2];if(ny)sel=null;
-  yv.hidden=true;mv.hidden=false;ttl.innerHTML='<small>THREESIXZERO · ROLLOUT</small>'+MN[mm-1]+' '+my;
+  yv.hidden=true;mv.hidden=false;ttl.innerHTML='<small>'+my+'</small>'+MN[mm-1];
   var pv=mm===1?(my===2027?[2026,12]:null):[my,mm-1],nx=mm===12?(my===2026?[2027,1]:null):[my,mm+1];
   b1.textContent='‹';b1.setAttribute('aria-label','Previous month');b0.hidden=false;b0.onclick=function(){location.hash='y'};
   b1.hidden=!pv;b1.onclick=function(){location.hash=ym(pv[0],pv[1])};
   b2.hidden=!nx;b2.onclick=function(){location.hash=ym(nx[0],nx[1])};
   renderMonth();window.scrollTo(0,0)
  }else{
-  yv.hidden=false;mv.hidden=true;b0.hidden=true;b2.hidden=true;b1.hidden=false;b1.textContent='Dec 2026';b1.setAttribute('aria-label','December 2026');b1.onclick=function(){location.hash='2026-12'};ttl.innerHTML='<small>THREESIXZERO · ROLLOUT</small>Sunset City · 2027';
+  yv.hidden=false;mv.hidden=true;b0.hidden=true;b2.hidden=true;b1.hidden=false;b1.textContent='Dec 2026';b1.setAttribute('aria-label','December 2026');b1.onclick=function(){location.hash='2026-12'};ttl.innerHTML='<small>THE LEGEND OF SUNSET CITY</small>2027';
   renderYear()}
 }
 document.getElementById('clr').onclick=function(){sel=null;renderMonth()};
 window.addEventListener('hashchange',render);render();
 })();
 </script>
-<div style="text-align:center;font:600 11px Inter,sans-serif;opacity:.55;padding:24px 0 8px">TLOSC app version 11</div>
+<div style="text-align:center;font:600 11px Inter,sans-serif;opacity:.55;padding:24px 0 8px">Jaden World version 14</div>
