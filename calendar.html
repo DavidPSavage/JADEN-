@@ -306,7 +306,7 @@ var yearEl=document.getElementById('year');
 function mini(y,m){var b=document.createElement('button');b.type='button';b.className='mon';b.setAttribute('role','listitem');b.setAttribute('aria-label',MN[m-1]+' '+y);
  var h='<h2>'+MN[m-1].slice(0,3)+(y===2026?' ’26':'')+'</h2><div class="mg">';var f=new Date(y,m-1,1).getDay(),n=new Date(y,m,0).getDate();
  for(var i=0;i<f;i++)h+='<i></i>';
- for(var d=1;d<=n;d++){var rs=rows.filter(function(r){return r.c!=='love'&&ok(r)&&hasDay(r,y,m,d)}),c=top(rs);
+ for(var d=1;d<=n;d++){var rs=rows.filter(function(r){return r.c!=='love'&&ok(r)&&hasDay(r,y,m,d)}).map(function(r){return {k:r.k}});dayNotes(y,m,d).forEach(function(k){var dk=norm(notes[k].dept||'plain');if(cur==='all'||dk===cur)rs.push({k:dk})});var c=top(rs);
   h+=c?'<i class="on '+c+'" style="background:'+bg(c)+'">'+d+'</i>':'<i>'+d+'</i>'}
  b.innerHTML=h+'</div>';b.onclick=function(){location.hash=ym(y,m)};return b}
 function renderYear(){yearEl.innerHTML='';yearEl.appendChild(mini(2026,12));for(var m=1;m<=12;m++)yearEl.appendChild(mini(2027,m))}
@@ -472,4 +472,4 @@ function render(){
 window.addEventListener('hashchange',render);render();
 })();
 </script>
-<div style="text-align:center;font:600 11px Inter,sans-serif;opacity:.55;padding:24px 0 8px">Jaden World version 28</div>
+<div style="text-align:center;font:600 11px Inter,sans-serif;opacity:.55;padding:24px 0 8px">Jaden World version 29</div>
